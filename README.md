@@ -1,4 +1,4 @@
-# 📱 Calculadora — React Native + Expo
+# Calculadora — React Native + Expo
 
 <div align="center">
 
@@ -63,63 +63,6 @@ Um **QR Code** aparecerá no terminal.
 | **iOS** | Abra a **câmera nativa** e aponte para o QR Code |
 
 >  O celular e o computador precisam estar na **mesma rede Wi-Fi**.
-
----
-
-##  Estrutura do projeto
-
-```
-calculadora-expo/
-├── App.js              # Componente principal — lógica + interface
-├── app.json            # Configurações do Expo
-├── package.json        # Dependências do projeto
-├── babel.config.js     # Configuração do transpilador
-├── .gitignore          # Arquivos ignorados pelo Git
-└── assets/             # Ícones e splash screen
-```
-
----
-
-##  Conceitos aplicados
-
-| Conceito | Onde é usado |
-|---|---|
-| `useState` | Gerencia display, operador e valores |
-| `PaperProvider` | Envolve o app com o tema do Paper |
-| `Button` (Paper) | Todos os botões da calculadora |
-| `SafeAreaView` | Adaptação a notch e barra de status |
-| `StyleSheet` | Estilização nativa e organizada |
-
----
-
-##  Problemas comuns
-
-**`npm install` deu erro de permissão**
-```bash
-# No Mac/Linux, tente:
-sudo npm install
-```
-
-**QR Code não funciona**
-- Confirme que celular e PC estão na mesma rede Wi-Fi
-- Tente pressionar `w` no terminal para abrir no navegador como alternativa
-
-**Expo Go não reconhece o projeto**
-```bash
-# Limpe o cache e reinicie:
-npx expo start --clear
-```
-
-**Dependências desatualizadas / conflito de versão**
-```bash
-npm install --legacy-peer-deps
-```
-
----
-
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins acadêmicos.
 
 ---
 
